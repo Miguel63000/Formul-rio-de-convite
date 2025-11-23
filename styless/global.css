@@ -1,0 +1,34 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --input-base: #1C1F21;
+  --input-stroke: #363B40;
+  --input-placeholder: #869198;
+
+  --shape-background: #131516;
+  --shape-body: #212427;
+  --shape-button: #2D3136;
+  --shape-hover: #383D42;
+
+  --text-body: #C8CDD0;
+  --text-heading: #F9F9F9;
+}
+
+body{
+  color: var(--text-body);
+  background-color: #212427;
+}
+
+
+.aside-container{
+  background-image: url(../assets/imagem/Background.png);
+  border-radius: 0.75rem;
+  margin-left: auto;
+  width: 25rem;
+  height: 45.5rem;
+}
+

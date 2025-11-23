@@ -1,0 +1,426 @@
+@import url(file.css);
+@import url(bottom.css);
+
+
+.intro{
+  display: grid;
+  justify-content: center;
+  padding: 6rem;
+  h1{
+    font-size: 1.75rem;
+  }
+}
+
+.intro1{
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+}
+
+.tudo1{
+  display: flex;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+
+  & input{
+    width: 17rem;
+    height: 3rem;
+  }
+ }
+
+ .titulo{
+  input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none;
+}
+
+ }
+
+.segmented-control {
+    display: flex;
+    background-color: var(--input-base);
+    border: 1px solid var(--input-stroke);
+    width: 17rem;
+    height: 3rem;
+    padding: .3rem;
+    border-radius: .6rem;
+    gap: .3rem;
+   
+
+    &:hover, &:focus-within{
+    border: 1px solid #59B2FF;
+  }
+}
+
+.segmented-control input {
+    display: none;
+}
+
+.option {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    padding: .4rem 0;
+
+    color: var(--text-body);
+
+    border-radius: .50rem;
+    cursor: pointer;
+}
+
+
+.option .icon {
+    width: 1.1rem;
+    height: 1.1rem;
+}
+
+
+.option .active {
+    display: none;
+}
+
+
+.segmented-control input:checked + label {
+    background-color: var(--input-stroke);
+    color: white;
+    border: 1px solid var(--input-stroke);
+}
+
+.segmented-control input:checked + label .default {
+    display: none;
+}
+
+.segmented-control input:checked + label .active {
+    display: inline;
+}
+
+.local input{
+  width: 17rem; 
+  height: 3rem;
+}
+
+.tudo2{
+  display: flex;
+  gap: 1rem;
+  font-family: "Open Sans", sans-serif;
+}
+
+.ola textarea{
+  background-color: var(--input-base);
+  border: 1px solid var(--input-stroke);
+  border-radius: 0.50rem;
+  width: 35rem;
+  height: 8rem;
+  padding: 1rem;
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+  color: #869198;
+  outline: none;
+
+  &:hover, &:focus-within{
+    border: 1px solid #59B2FF;
+  }
+
+  &:invalid{
+    border: 0.125rem solid #FF5959;
+  }
+
+  &:valid + .error{
+    display: none;
+  }
+}
+
+.pintura{
+  display: flex;
+  gap: 0.75rem; 
+  font-size: 1rem;
+  margin-top: 3rem;
+}
+
+.error{
+  display: flex;
+  gap: 0.5rem;
+
+  span{
+    color: #FF5959;
+  }
+}
+
+
+.color-selector {
+  display: flex;
+  gap: 1rem;
+}
+
+.color input {
+  display: none;
+}
+
+.color span {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 2rem;
+  display: block;
+  transition: .2s;
+  border: 0.40rem solid var(--input-stroke);
+  cursor: pointer;
+}
+
+
+.color input:checked + span {
+  box-shadow: 0 0 0 0.125rem #59B2FF;
+}
+
+.tema h1{
+  font-size: 0.875rem;
+}
+
+.foto-tudo{ 
+  display: grid; 
+  grid-template-columns: repeat(4, 8.375rem); gap: 1rem;
+
+  
+ }
+
+ .foto{ 
+  background-color: #2D3136;
+  border: 1px solid #869198; 
+  width: 8.375rem; 
+  height: 6.4375rem; 
+  border-radius: 0.50rem; 
+  cursor: pointer; 
+
+  &:hover{ 
+    outline: 2px solid #59B2FF;
+   } 
+}
+
+.foto img{ 
+  width: 7.875rem; 
+  height: 4rem; 
+  margin-top: 0.20rem;
+  margin-left: 0.20rem; 
+}
+
+.foto label{ 
+  font-size: 0.875rem; 
+  font-family: "Open Sans", sans-serif; 
+  display: flex; 
+  justify-content: center; 
+  margin-top: 0.10rem; 
+}
+
+.foto:has(input:checked){
+  outline: 2px solid #59B2FF;
+}
+
+.switch{
+  position: relative;
+  width: 4rem;
+  height: 2rem;
+  display: inline-block;
+}
+
+.switch input{
+  opacity: 0;
+  width: 0;
+  height: 0;
+  
+}
+
+.slider{
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--input-stroke);
+  border-radius: 2rem;
+  transition: 0.3s ease;
+  cursor: pointer;
+  
+}
+
+.slider::before{
+  content: "";
+  position: absolute;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--input-stroke);
+  border-radius: 2rem;
+  top: 50%;
+  left: 0.2rem;
+  transform: translateY(-50%);
+  transition: 01s ease;
+}
+
+.switch input:checked + .slider{
+  background-color: #59B2FF;
+  border: 1px solid var(--input-stroke);
+}
+
+.switch input:checked + .slider::before{
+  background-color: #ffffff;
+  transform: translate(30px, -50%);
+}
+
+.inpo4{
+  margin-top: 1.75rem;
+}
+
+.opa{
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+
+
+.file-nobru{
+  width: 7.4375rem;
+  height: 2.5rem;
+  background-color: var(--input-stroke);
+  border-radius: 0.80rem;
+  padding: 0.50rem;
+  position: relative;
+  align-items: center;
+  display: flex;
+  gap: 0.50rem;
+
+  & input{
+  position: absolute;
+  display: inline;
+  outline: none;
+  border: none;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  opacity: 0;
+}
+}
+
+.alinhamento{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.inpo4{
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+}
+
+.titulo-1{
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 3rem;
+}
+
+.titulo-1 h1{
+  color: #F9F9F9;
+  font-size: 1.125rem;
+
+}
+
+.oli input{
+  display: inline;
+  outline: none;
+
+  &:invalid{
+    border: 0.125rem solid #FF5959;
+  }
+
+  &:valid + .erro{
+    display: none;
+  }
+}
+
+.erro{
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.50rem;
+  color: #FF5959;
+  font-size: 0.75rem;
+}
+
+.contato input{
+  display: inline;
+  width: 16rem;
+  height: 3rem;
+}
+
+.contato{
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.contato input{
+  display: inline;
+  outline: none;
+
+  &:invalid{
+    border: 0.125rem solid #FF5959;
+  }
+
+  &:valid + .erro{
+    display: none;
+  }
+}
+
+.check {
+  width: 20px;
+  height: 20px;
+  appearance: none;  
+  -webkit-appearance: none;
+
+  /* border: 2px solid #777; */
+  border-radius: 4px;
+  background-color: #1C1F21;
+  cursor: pointer;
+  position: relative;
+}
+
+.check:checked {
+  background-color: #1C1F21;  
+  border-color: #363B40;
+  outline: 0.10rem solid #59B2FF;     
+}
+
+.check:checked::after {
+  content: "✔";               
+  color: #59B2FF;         
+  font-size: 16px;
+  position: absolute;
+  left: .60rem;
+  top: 0.20rem;
+}
+
+.marca-1 input{
+  display: inline;
+}
+
+.tudo-10{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+
+  h1{
+    font-size: 0.875rem;
+  }
+  
+  span{
+    display: inline;
+    border: none;
+    color: #59B2FF;
+  }
+}
+
+.marca-1{
+  margin-top: 3rem;
+}
+
+.botao-40 input{
+  display: inline;
+}

@@ -1,0 +1,55 @@
+.app{
+  display: grid;
+  grid-template-columns: 38% 40% ;
+  height: 100vh;
+}
+
+main{
+
+  & .main-container{
+    max-width: 38rem;
+    margin-left: auto;
+  }
+}
+
+aside{
+
+  
+  & .aside-container{
+    max-width: 40rem;
+    margin-left: auto;
+  }
+}
+
+input{
+  width: 35rem;
+  height: 3rem;
+  border-radius: 0.50rem;
+  background-color: #1C1F21;
+  border: 1px solid #363B40;
+  color: #869198;
+  padding: 1rem;    
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+
+  &:hover, &:focus-within{
+    outline: 1px solid #59B2FF;
+  }
+}
+
+legend{
+  margin-bottom: 1rem;
+  margin-top: 1.5rem;
+}
+
+fieldset{
+  border: none;
+  display: grid;
+}
+
+input:focus,
+section:focus,
+template:focus
+{
+  outline: 1px solid #59B2FF;
+}

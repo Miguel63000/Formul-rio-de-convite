@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de convite </title>
+  <link rel="stylesheet" href="styless/index.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Asap:ital,wght@0,100..900;1,100..900&family=Baloo+2:wght@400..800&family=Inconsolata:wght@200..900&family=Leckerli+One&family=Maven+Pro:wght@400..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="app">
+       <aside class="aside-container">
+          <div class="inicio">
+            <img src="assets/icons/Logo.svg" alt="">
+            <h1 class="logo"><span>Festivite</span></h1>
+            <p class="heading-md">Crie um convite digital para o seu evento</p>
+          </div>
+       </aside>
+
+   <main class="main-container">
+     <div class="intro">
+          <h1 class="heading-md">Crie seu convite</h1>
+          <div class="intro1">
+            <img src="assets/icons/calendario.svg" alt="icone de calendario">
+            <h2 class="heading-md">Sobre o evento</h2>
+        </div>
+
+         <form method="post" enctype="multipart/form-data">
+            <fieldset class="tudo">
+              <div class="titulo">
+                <legend class="body-md">Título</legend>
+                <input type="text" name="fullname" id="titulo" placeholder="Nome do evento">
+              </div>
+          </fieldset>
+
+            <fieldset class="tudo1">
+              <div class="titulo">
+                <legend class="body-md">Início</legend>
+                <input type="date" name="fulldate" id="date" lang="pt-Br">
+              </div>
+
+              <div class="titulo">
+                <legend class="body-md">Fim</legend>
+                <input type="date" name="fulldate" id="date" lang="pt-Br">
+              </div>
+
+            </fieldset>
+
+             <fieldset class="tudo2">
+                    <div class="inpo">
+                      <legend class="heading-md">Tipo</legend>
+                      <div class="segmented-control">
+                        <input type="radio" name="tipo" id="presencial" checked>
+                        <label for="presencial" class="option">
+                          <img class="icon default" src="assets/icons/buli.svg" alt="">
+                          <img class="icon active" src="assets/icons/bulin.svg" alt="">
+                          Presencial
+                        </label>
+                        
+                        <input type="radio" name="tipo" id="online">
+                        <label for="online" class="option">
+                          <img class="icon default" src="assets/icons/video2.svg" alt="">
+                          <img class="icon active" src="assets/icons/video1.svg" alt="">
+                          Online
+                        </label>
+                      </div>
+                    </div>
+                                 
+                      <div class="local">
+                        <div class="local-tx">
+                          <legend class="heading-md">Local</legend>
+                          <input type="text" id="local-ts" name="local" placeholder="Link ou endereço">
+                        </div>
+                      </div>
+              </fieldset>
+
+              <fieldset class="decri">
+                <div class="ola">
+                  <legend class="heading-md">Descrição</legend>
+                  <textarea name="Descrição" id="des" placeholder="Escreva sobre os detalhes do evento" required></textarea>
+                  <div class="error body-md">
+                    <img src="assets/icons/erro.svg" alt="icone de erro">
+                    <span>Error message</span>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="pintura">
+                <img src="assets/icons/pintura.svg" alt="">
+                <h1 class="heading-md">Personalização</h1>
+              </fieldset>
+
+              <fieldset class="principal">
+                <div class="cor">
+                  <legend class="body-md">Cor principal</legend>
+                </div>
+              </fieldset>
+
+              <fieldset class="color">
+                <div class="color-selector">
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#4ba3ff">
+                    <span style="background:#59B2FF"></span>
+                  </label>
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#6a4bff">
+                    <span style="background:#6A59FF"></span>
+                  </label>
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#b14bff">
+                    <span style="background:#B259FF"></span>
+                  </label>
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#ff4b7a">
+                    <span style="background:#FF59F9"></span>
+                  </label>
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#ff7a4b">
+                    <span style="background:#FF598B"></span>
+                  </label>
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#ffc44b">
+                    <span style="background:#FF5959"></span>
+                  </label>
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#ffc44b">
+                    <span style="background:#FF8B59"></span>
+                  </label>
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#ffc44b">
+                    <span style="background:#FFCD59"></span>
+                  </label>
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#ffc44b">
+                    <span style="background:#E1FF59"></span>
+                  </label>
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#ffc44b">
+                    <span style="background:#59FF91"></span>
+                  </label>
+
+                  <label class="color">
+                    <input type="radio" name="mainColor" value="#ffc44b">
+                    <span style="background:#59FFF9"></span>
+                  </label>
+                </div>
+                
+                <fieldset class="cor">
+                  <div class="tema-inicio">
+                    <legend class="heading-md">Tema do evento</legend>
+                    
+                    <div class="foto-tudo">
+                        <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/imagem1.svg">
+                            <label>Aniversário</label>
+                          </label>
+                        </div>
+ 
+                        <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image.svg">
+                            <label>Infantil</label>
+                          </label>
+                        </div>
+
+                     <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image.png">
+                            <label>Formatura</label>
+                          </label>
+                        </div>
+
+                        <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image (1).svg">
+                            <label>Casamento</label>
+                          </label>
+                        </div>
+
+                       <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image (3).svg">
+                            <label>Chá de bebê</label>
+                          </label>
+                        </div>
+
+                        <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image (4).svg">
+                            <label>Chá de panela</label>
+                          </label>
+                        </div>
+
+                        <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image (5).svg">
+                            <label>Carnaval</label>
+                          </label>
+                        </div>
+
+                       <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image (6).svg">
+                            <label>Páscoa</label>
+                          </label>
+                        </div>
+
+                        <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image (7).svg">
+                            <label>São João</label>
+                          </label>
+                        </div>
+
+                       <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image (8).svg">
+                            <label>Halloween</label>
+                          </label>
+                        </div>
+
+                       <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image (9).svg">
+                            <label>Natal</label>
+                          </label>
+                        </div>
+ 
+                       <div class="foto-tudo">
+                          <label class="foto">
+                            <input type="checkbox">
+                            <img src="assets/imagem/Image (10).svg">
+                            <label>Outro</label>
+                          </label>
+                        </div>
+                        
+                    </div>
+                </fieldset>
+
+                <fieldset class="botao">
+                    <div class="inpo4">
+                      <div class="legene">                        
+                        <legend class="heading-md">Estilo</legend>
+                        <label for="texte" class="opa body-md">
+                            <label class="switch">
+                              <input id="modo" type="checkbox">
+                              <figure class="slider"></figure>
+                            </label>   
+                            Escuro
+                        </label>                                        
+                      </div>
+
+                      <div class="file">
+                        
+                        <legend class="heading-md">Foto de capa</legend>
+                        <div class="alinhamento">
+                          <div class="file-nobru">                          
+                            <input type="file" id="dowload" name="capa">                         
+                            <img src="assets/icons/dowload.svg" alt="icone de dowload">
+                            <label for="Selecionar" class="body-md">Selecionar</label>
+                          </div>
+                          <label for="text" class="body-md">Nenhum arquivo selecionado</label>
+                        </div>
+                       </div>
+
+                    </div>
+              </fieldset>
+
+              <fieldset class="dados">
+                <div class="titulo-1">
+                  <img src="assets/icons/quadrado.svg" alt="">
+                  <h1 class="heading-md">Dados para contato</h1>
+                </div>
+
+                <div class="oli">
+                  <legend class="heading-md">Nome</legend>
+                  <input type="text" name="nome" id="fullname" required placeholder="Nome completo">
+                  <div class="erro body-md">
+                    <img src="assets/icons/erro.svg" alt="icone de erro">
+                    <figure>Campo obrigatório</figure>
+                  </div>
+                </div>
+
+                <div class="contato">
+                  <div class="email">
+                    <legend class="heading-md">E-mail</legend>
+                    <input type="email" name="gmail" id="email" placeholder="exemplo@email.com" required>
+                    <div class="erro body-md">
+                      <img src="assets/icons/erro.svg" alt="icone de erro">
+                      <figure>Insira um e-mail válido</figure>
+                    </div>
+                  </div>
+
+                  <div class="telefone">
+                    <legend class="heading-md">Telefone</legend>
+                    <input type="tel" name="tel" id="telefone" placeholder="(99) 99999-9999" required>
+                    <div class="erro body-md">
+                      <img src="assets/icons/erro.svg" alt="icone de erro">
+                      <figure>Insira um Telefone válido</figure>
+                    </div>
+                  </div>
+                </div>
+              </fieldset>
+
+             <fieldset class="marca">
+                
+              <div class="marca-1">
+                <label for="modo">
+                  <div class="tudo-10">                   
+                    <div class="marca-click">
+                      <input type="checkbox" class="check">
+                      <figure class="click"></figure>
+                    </div>
+                    <h1 class="body-md">Li e concordo com os <span>Termos e Condições</span> e com a <span>Política de Privacidade</h1>
+                  </div>
+                 </label>
+                 
+                <label for="modo">
+                  <div class="tudo-10">                   
+                    <div class="marca-click">
+                      <input type="checkbox" class="check">
+                      <figure class="click"></figure>
+                    </div>
+                    <h1 class="body-md">Aceito receber atualizações e promoções por e-mail</span></h1>
+                  </div>
+                 </label>    
+  
+                 <label for="modo">
+                  <div class="tudo-10">                   
+                    <div class="marca-click">
+                      <input type="checkbox" class="check">
+                      <figure class="click"></figure>
+                    </div>
+                    <h1 class="body-md">Aceito receber atualizações e promoções por SMS</h1>
+                  </div>
+                 </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="botao-acabo">
+                <div class="botao-40">
+                  <button class="botao-configure">
+                    <img src="assets/icons/nola.svg" alt="icone de bandeira">
+                    <p>Gerar convite</p>
+                  </button>
+                </div>
+              </fieldset>
+            </div>
+          </fieldset>
+        </form>
+       </div>
+      </main>
+</body>
+</html>

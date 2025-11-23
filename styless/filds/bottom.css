@@ -1,0 +1,20 @@
+.botao-40 button{
+  width: 11rem;
+  height: 3rem;
+  background-color: #1D6FB6;
+  border: 1rem solid #1D6FB6;
+  border-radius: 0.50rem;
+  color: #F9F9F9;
+  font-size: 1rem;
+}
+
+.botao-40{
+  margin-top: 3rem;
+  margin-left: auto;
+}
+
+.botao-configure{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}

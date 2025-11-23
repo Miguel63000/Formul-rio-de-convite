@@ -1,0 +1,11 @@
+@import url(main.css);
+
+.inicio{
+  display: grid;
+  gap: 1rem;
+  padding: 2.50rem;
+
+  span{
+    color: red;
+  }
+}
